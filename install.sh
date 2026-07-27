@@ -25,7 +25,7 @@ NC='\033[0m' # No Color
 # Configuration
 # ============================================================================
 
-MINIPLUG_REPO="${MINIPLUG_REPO:-https://github.com/yourusername/miniplug}"
+MINIPLUG_REPO="${MINIPLUG_REPO:-https://github.com/contactsetya-maker/zsh}"
 MINIPLUG_BRANCH="${MINIPLUG_BRANCH:-main}"
 MINIPLUG_INSTALL_DIR="${MINIPLUG_INSTALL_DIR:-$HOME/.local/share/miniplug}"
 MINIPLUG_BIN_DIR="${MINIPLUG_BIN_DIR:-$HOME/.local/bin}"
@@ -327,16 +327,16 @@ create_example_config() {
 # Format: miniplug plugin <user/repo> or <full-url>
 
 # ZSH Syntax Highlighting
-# miniplug plugin zsh-users/zsh-syntax-highlighting
+miniplug plugin zsh-users/zsh-syntax-highlighting
 
 # ZSH Autosuggestions
-# miniplug plugin zsh-users/zsh-autosuggestions
+miniplug plugin zsh-users/zsh-autosuggestions
 
 # ZSH Completions
-# miniplug plugin zsh-users/zsh-completions
+miniplug plugin zsh-users/zsh-completions
 
 # History Substring Search
-# miniplug plugin zsh-users/zsh-history-substring-search
+miniplug plugin zsh-users/zsh-history-substring-search
 
 # Fast Syntax Highlighting (alternative)
 # miniplug plugin zdharma/fast-syntax-highlighting
@@ -349,7 +349,7 @@ create_example_config() {
 # Format: miniplug theme <user/repo> or <full-url>
 
 # Powerlevel10k (popular theme)
-# miniplug theme romkatv/powerlevel10k
+miniplug theme romkatv/powerlevel10k
 
 # Spaceship Prompt
 # miniplug theme denysdovhan/spaceship-prompt
@@ -362,24 +362,24 @@ create_example_config() {
 # ============================================================================
 
 # Uncomment to disable auto-load on startup
-# export MINIPLUG_AUTO_LOAD=0
+export MINIPLUG_AUTO_LOAD=0
 
 # Uncomment to change install location
-# export MINIPLUG_HOME="$HOME/.local/share/miniplug"
+ export MINIPLUG_HOME="$HOME/.local/share/miniplug"
 
 # ============================================================================
 # Custom Functions
 # ============================================================================
 
 # Uncomment to run custom code before loading plugins
-# function minirc_pre_load() {
-#     echo "Pre-load hook running..."
-# }
+function minirc_pre_load() {
+    echo "Pre-load hook running..."
+ }
 
 # Uncomment to run custom code after loading plugins
-# function minirc_post_load() {
-#     echo "Post-load hook running..."
-# }
+function minirc_post_load() {
+    echo "Post-load hook running..."
+ }
 
 # ============================================================================
 # End of Configuration
